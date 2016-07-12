@@ -21,13 +21,11 @@ Gets the bookings and the items in the future for a courier.
 - name = the courier's name  
 
 **Result data structure:**  
-
-**Result data structure:**  
 - bookings: {the checkfront booking object except 'meta' and 'items'}  
 - items: {the checkfront item inside the booking, adding 'booking_uid' and 'booking_id' fields for reference}  
 
 
-###In the future by courier name
+###By booking and item id
 POST|GET /bookings/by_booking_and_item   
 Gets the booking and the item requested 
  
@@ -35,7 +33,6 @@ Gets the booking and the item requested
 - booking_id = integer  
 - item_id = integer  
 
-**Result data structure:**  
 
 **Result data structure:**  
 - bookings: {the checkfront booking object except 'meta' and 'items'}  
