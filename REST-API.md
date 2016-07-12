@@ -36,4 +36,4 @@ Gets the booking and the item requested
 
 **Result data structure:**  
 - bookings: {the checkfront booking object except 'meta' and 'items'}  
-- items: {the checkfront item inside the booking}  
+- items: {the checkfront item inside the booking, adding 'category' field}  
