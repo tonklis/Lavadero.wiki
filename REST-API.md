@@ -21,8 +21,8 @@ Gets the bookings and the items in the future for a courier.
 - name = the courier's name  
 
 **Result data structure:**  
-- bookings: {the checkfront booking object except 'meta' and 'items'}  
-- items: {the checkfront item inside the booking, adding 'booking_uid' and 'booking_id' fields for reference}  
+- bookings: [{the checkfront booking object except 'meta' and 'items'}]  
+- items: [{the checkfront item inside the booking, adding 'booking_uid' and 'booking_id' fields for reference}]  
 
 
 ###By booking and item id
@@ -33,7 +33,18 @@ Gets the booking and the item requested
 - booking_id = integer  
 - item_id = integer  
 
+**Result data structure:**  
+- bookings: [{the checkfront booking object except 'meta' and 'items'}]  
+- items: [{the checkfront item inside the booking, adding 'category' field}]   
+
+###Change Status
+POST|GET /bookings/change_status   
+Changes the booking status. 
+ 
+**Parameters:**
+- booking_id = integer  
+- old_status_id = The initial status (string)  
+- new_status_id = The final status (string)  
 
 **Result data structure:**  
-- bookings: {the checkfront booking object except 'meta' and 'items'}  
-- items: {the checkfront item inside the booking, adding 'category' field}  
+- bookings: [{the checkfront booking object except 'meta' and 'items'}]  
