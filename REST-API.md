@@ -48,3 +48,15 @@ Changes the booking status.
 
 **Result data structure:**  
 - bookings: [{the checkfront booking object except 'meta' and 'items'}]  
+
+###Change Status
+POST|GET /bookings/change_params   
+Adds or changes params associated to a booking.  
+ 
+**Parameters:**
+- booking_id = integer  
+- name = The parameter name (string)  
+- value = The parameter value (string)  
+
+**Result data structure:**  
+- bookings: [{the checkfront booking object except 'meta' and 'items'}]   
