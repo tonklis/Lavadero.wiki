@@ -50,7 +50,7 @@ Changes the booking status.
 - bookings: [{the checkfront booking object except 'meta' and 'items'}]  
 
 ###Change Status
-POST|GET /bookings/change_params   
+POST|GET /bookings/change_param   
 Adds or changes params associated to a booking.  
  
 **Parameters:**
