@@ -64,7 +64,7 @@ Adds or changes params associated to a booking.
 ##Questions
 
 ###Tree
-GET /questions/tree
+GET /questions/tree  
 Gets the nested questions and answers from the root question(s).   
  
 QUESTION_TYPE possible values: RATE, SINGLE, MULTIPLE  
