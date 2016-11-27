@@ -60,3 +60,15 @@ Adds or changes params associated to a booking.
 
 **Result data structure:**  
 - bookings: [{the checkfront booking object except 'meta' and 'items'}]   
+
+##Questions
+
+###Tree
+GET /questions/tree
+Gets the nested questions and answers from the root question(s).   
+ 
+QUESTION_TYPE possible values: RATE, SINGLE, MULTIPLE  
+
+**Result data structure:**  
+- questions: [{id, text, question_type, required, child_answers: [{id, text, parent_question_id, child_question:{id, text, question_type, required, child_answers...}}]}, ]   
+
