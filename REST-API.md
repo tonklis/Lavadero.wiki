@@ -70,5 +70,19 @@ Gets the nested questions and answers from the root question(s).
 QUESTION_TYPE possible values: RATE, SINGLE, MULTIPLE  
 
 **Result data structure:**  
-- questions: [{id, text, question_type, required, child_answers: [{id, text, parent_question_id, child_question:{id, text, question_type, required, child_answers...}}]}, ]   
+- questions: [{id, text, question_type, required, child_answers: [{id, text, parent_question_id, child_question:{id, text, question_type, required, child_answers...}}]}]   
+
+##Feedbacks
+
+###Batch create
+POST /feedbacks/batch_create   
+Creates feedback associated to an answer picked.  
+ 
+**Parameters:**
+- answer_id = the answer's ID.  
+- checkfront_order_id = the checkfront's order ID.  
+- description = the answer's description (if any, optional).  
+
+**Result data structure:**  
+- feedbacks: [{order_id, answer_id, description}]   
 
